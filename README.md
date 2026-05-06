@@ -67,8 +67,10 @@ Data is pulled automatically from Yahoo Finance via `yfinance`.
 
 | Metric | Traditional | ML-Enhanced |
 |---|---|---|
-| Total Return | ~22% | ~9% |
-| Sharpe Ratio | ~0.48 | TBD |
-| Max Drawdown | -6.4% | TBD |
+| Total Return | 22.74% | 14.81% |
+| Annualized Return | 7.34% | 4.79% |
+| Annualized Volatility | 6.97% | 5.19% |
+| Sharpe Ratio | 0.48 | 0.15 |
+| Max Drawdown | -6.41% | -3.76% |
 
-The traditional strategy is market-neutral with low drawdown. The ML upgrade is a work in progress — the regression R² is low (0.04), which is expected for next-day return prediction, and further feature engineering is ongoing.
+The traditional strategy outperforms on returns and Sharpe ratio. The ML strategy trades more frequently but with lower conviction, dragging down risk-adjusted performance. Both strategies are market-neutral with modest drawdowns compared to buy-and-hold. Further feature engineering (spread momentum, rolling correlation) is ongoing.
